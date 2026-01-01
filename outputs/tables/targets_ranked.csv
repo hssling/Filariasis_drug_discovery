@@ -1,0 +1,51 @@
+Rank,Gene,Symbol,Pathway,Clinical_Phase,PubMed_Count,Druggability,Composite_Score
+1,Transforming Growth Factor Beta 1,TGFB1,fibrosis,Chronic,1250,High,0.9752966659527944
+2,Tumor Necrosis Factor,TNF,inflammation,Acute,1250,High,0.9309908311154546
+3,Interleukin-6,IL6,inflammation,Acute,980,High,0.8568435686694944
+4,Hypoxia Inducible Factor 1 Alpha,HIF1A,lymphatic,Chronic,850,High,0.8152018669802881
+5,Nuclear Factor Kappa B Subunit 1,NFKB1,inflammation,Both,850,High,0.7803151643789402
+6,Toll Like Receptor 4,TLR4,wolbachia,Acute,650,High,0.7711180134954452
+7,Vascular Endothelial Growth Factor C,VEGFC,lymphatic,Chronic,520,High,0.7616024285183507
+8,Toll Like Receptor 2,TLR2,wolbachia,Acute,580,High,0.7575094339031871
+9,Matrix Metallopeptidase 9,MMP9,fibrosis,Both,620,High,0.7371353419181246
+10,Interleukin-4,IL4,th2_response,Chronic,650,High,0.7299638571128361
+11,Interleukin-1 Beta,IL1B,inflammation,Acute,720,High,0.7200414280763765
+12,Angiopoietin 2,ANGPT2,lymphatic,Chronic,520,High,0.710292032549606
+13,Connective Tissue Growth Factor,CTGF,fibrosis,Chronic,520,High,0.7069585024436915
+14,Matrix Metallopeptidase 2,MMP2,fibrosis,Both,485,High,0.7031329472720723
+15,NLR Family Pyrin Domain Containing 3,NLRP3,wolbachia,Acute,520,High,0.6953301662219368
+16,Fibronectin 1,FN1,fibrosis,Chronic,620,Moderate,0.688076149599928
+17,FMS Related Tyrosine Kinase 4,FLT4,lymphatic,Chronic,420,High,0.6868770438403397
+18,Collagen Type I Alpha 1,COL1A1,fibrosis,Chronic,650,Moderate,0.6850098758254022
+19,Interleukin-13,IL13,th2_response,Chronic,520,High,0.6841441131026504
+20,Vascular Endothelial Growth Factor D,VEGFD,lymphatic,Chronic,380,High,0.681524814034221
+21,Platelet Derived Growth Factor Subunit B,PDGFB,fibrosis,Chronic,420,High,0.6752693357254616
+22,Interleukin-5,IL5,th2_response,Chronic,420,High,0.6669453088632891
+23,MYD88 Innate Immune Signal Transduction,MYD88,wolbachia,Acute,420,High,0.6634720200956054
+24,KIT Proto-Oncogene,KIT,mast_cell,Acute,580,High,0.657683846798602
+25,Nucleotide Binding Oligomerization Domain 2,NOD2,wolbachia,Acute,380,High,0.6527122263341631
+26,Interleukin-33,IL33,inflammation,Both,420,High,0.6524367437275016
+27,Interleukin-10,IL10,inflammation,Protective,485,High,0.649160775272238
+28,Signal Transducer And Activator 6,STAT6,th2_response,Chronic,320,High,0.6272956956252926
+29,TIMP Metallopeptidase Inhibitor 1,TIMP1,fibrosis,Chronic,380,Moderate,0.6200702181989542
+30,Actin Alpha 2,ACTA2,fibrosis,Chronic,380,Moderate,0.6185944446610983
+31,Interleukin-8,CXCL8,inflammation,Acute,520,Moderate,0.6183626005693212
+32,Periostin,POSTN,fibrosis,Chronic,380,Moderate,0.6158046944962552
+33,Collagen Type III Alpha 1,COL3A1,fibrosis,Chronic,420,Moderate,0.6154337171791262
+34,Lymphatic Vessel Endothelial Hyaluronan Receptor 1,LYVE1,lymphatic,Chronic,320,Moderate,0.6067999024426403
+35,C-C Motif Chemokine Receptor 3,CCR3,th2_response,Chronic,245,High,0.6027215155046135
+36,Prospero Homeobox 1,PROX1,lymphatic,Chronic,285,Moderate,0.5943207455103258
+37,GATA Binding Protein 3,GATA3,th2_response,Chronic,380,Moderate,0.5907211345332258
+38,Podoplanin,PDPN,lymphatic,Chronic,245,Moderate,0.5854323422751582
+39,Fc Fragment Of IgE Receptor Ia,FCER1A,mast_cell,Acute,320,High,0.5830849170575828
+40,Histidine Decarboxylase,HDC,mast_cell,Acute,245,High,0.576209265503524
+41,C-C Motif Chemokine Ligand 2,CCL2,inflammation,Acute,380,Moderate,0.5689616250033603
+42,SRY-Box Transcription Factor 18,SOX18,lymphatic,Chronic,180,Moderate,0.5572714287159317
+43,C-C Motif Chemokine Ligand 11,CCL11,eosinophil,Chronic,285,Moderate,0.5439254239412398
+44,Tryptase Alpha/Beta 1,TPSAB1,mast_cell,Acute,285,Moderate,0.5150316168696216
+45,C-C Motif Chemokine Ligand 24,CCL24,eosinophil,Chronic,180,Moderate,0.5112962686151377
+46,C-C Motif Chemokine Ligand 26,CCL26,eosinophil,Chronic,145,Moderate,0.5042140960773109
+47,Chymase 1,CMA1,mast_cell,Acute,220,Moderate,0.49566334887768176
+48,Eosinophil Peroxidase,EPX,eosinophil,Chronic,220,Low,0.4689721105470325
+49,Ribonuclease A Family Member 3,RNASE3,eosinophil,Chronic,180,Low,0.46487762331298216
+50,Proteoglycan 2,PRG2,eosinophil,Chronic,145,Low,0.45710146623660936

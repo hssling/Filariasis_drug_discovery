@@ -1,0 +1,22 @@
+Drug,Target,Related_Gene,pChEMBL,Phase,Evidence
+DEC (Diethylcarbamazine),Microfilaria,TLR2,7.0,4,MDA standard
+Ivermectin,Microfilaria,TLR2,8.5,4,MDA component
+Albendazole,Adult worm,TLR2,7.5,4,MDA component
+Doxycycline,Wolbachia,TLR2,8.0,4,Wolbachia-targeting
+Rifampicin,Wolbachia,TLR2,8.5,4,Wolbachia combination
+Pirfenidone,TGFB1,TGFB1,7.5,4,Antifibrotic
+Nintedanib,VEGFR/PDGFR,VEGFC,8.8,4,Antifibrotic/anti-VEGF
+Losartan,AT1R/TGFB,TGFB1,8.0,4,Antifibrotic off-label
+Pentoxifylline,TNF/PDE,TNF,6.2,4,Anti-inflammatory
+Dexamethasone,GR,IL6,8.0,4,ADL episodes
+Prednisolone,GR,IL6,7.5,4,Short course
+Compression therapy,Mechanical,VEGFC,0.0,4,Lymphedema
+Limb elevation,Mechanical,FLT4,0.0,4,Lymphedema
+Skin care/hygiene,Prevention,TLR2,0.0,4,ADL prevention
+Hydrocelectomy,Surgical,VEGFD,0.0,4,Definitive
+Tocilizumab,IL6R,IL6,9.0,4,Cytokine modulation
+Fresolimumab,TGFB,TGFB1,8.5,3,Anti-TGFB (research)
+Dupilumab,IL4R,IL4,9.0,4,Anti-Th2
+Mepolizumab,IL5,IL5,9.0,4,Anti-eosinophil
+Antihistamines,H1R,HDC,7.0,4,ADL symptoms
+Analgesics,COX,TNF,5.5,4,Pain management

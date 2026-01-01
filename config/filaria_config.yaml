@@ -1,0 +1,64 @@
+# Filariasis HDT Pipeline Configuration
+# Focus: Lymphatic Filariasis - Lymphedema and Hydrocele
+
+project:
+  name: "Filariasis_HDT_Pipeline"
+  version: "1.0.0"
+  author: "Siddalingaiah H S"
+  email: "hssling@yahoo.com"
+  orcid: "0000-0002-4771-8285"
+  institution: "SIMS Tumkur, Karnataka"
+
+disease:
+  name: "Lymphatic Filariasis"
+  pathogens: ["Wuchereria bancrofti", "Brugia malayi"]
+  icd10: "B74"
+  vector: "Culex, Anopheles, Aedes mosquitoes"
+  endemic_states: "Bihar, UP, Jharkhand, Odisha, Tamil Nadu, Kerala"
+  global_burden: "India: 40% of global cases"
+  morbidity: "Lymphedema (elephantiasis), hydrocele"
+  elimination_target: "2030"
+  current_strategy: "MDA (DEC + Albendazole + Ivermectin)"
+
+gene_signature:
+  size: 50
+  source: "GEO_curated + fibrosis_literature"
+  datasets:
+    - GSE36154   # Filarial infection
+    - GSE25550   # Wolbachia response
+    - GSE44270   # Fibrosis signatures
+
+pathways:
+  lymphatic:
+    genes: [VEGFC, VEGFD, FLT4, PROX1, LYVE1, PDPN, SOX18]
+    weight: 0.95
+  fibrosis:
+    genes: [TGFB1, COL1A1, COL3A1, ACTA2, CTGF, FN1, MMP2, TIMP1]
+    weight: 0.95
+  wolbachia:
+    genes: [TLR2, TLR4, MYD88, NOD2, NLRP3]
+    weight: 0.90
+  inflammation:
+    genes: [IL6, TNF, IL1B, IL10, CCL2, CXCL8]
+    weight: 0.85
+  th2_response:
+    genes: [IL4, IL5, IL13, GATA3, STAT6, CCR3]
+    weight: 0.85
+  eosinophil:
+    genes: [CCL11, CCL24, CCL26, EPX, RNASE3, PRG2]
+    weight: 0.80
+  mast_cell:
+    genes: [TPSAB1, CMA1, KIT, FCER1A, HDC]
+    weight: 0.75
+
+clinical_phases:
+  asymptomatic: "Microfilaremia without symptoms"
+  acute: "ADL (acute dermatolymphangioadenitis)"
+  chronic: "Lymphedema grades 1-7, hydrocele"
+  MDA: "Mass drug administration for transmission interruption"
+
+output:
+  figures: 5
+  tables: 3
+  references: 35
+  word_count: 3200

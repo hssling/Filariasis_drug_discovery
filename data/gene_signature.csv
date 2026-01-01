@@ -1,0 +1,51 @@
+Gene,Symbol,Pathway,Clinical_Phase,PubMed_Count,Druggability,Description
+Vascular Endothelial Growth Factor C,VEGFC,lymphatic,Chronic,520,High,Lymphangiogenesis
+Vascular Endothelial Growth Factor D,VEGFD,lymphatic,Chronic,380,High,Lymphatic growth
+FMS Related Tyrosine Kinase 4,FLT4,lymphatic,Chronic,420,High,VEGFR3
+Prospero Homeobox 1,PROX1,lymphatic,Chronic,285,Moderate,Lymphatic master TF
+Lymphatic Vessel Endothelial Hyaluronan Receptor 1,LYVE1,lymphatic,Chronic,320,Moderate,Lymphatic marker
+Podoplanin,PDPN,lymphatic,Chronic,245,Moderate,Lymphatic endothelium
+SRY-Box Transcription Factor 18,SOX18,lymphatic,Chronic,180,Moderate,Lymphatic development
+Transforming Growth Factor Beta 1,TGFB1,fibrosis,Chronic,1250,High,Master fibrosis driver
+Collagen Type I Alpha 1,COL1A1,fibrosis,Chronic,650,Moderate,ECM collagen
+Collagen Type III Alpha 1,COL3A1,fibrosis,Chronic,420,Moderate,ECM collagen
+Actin Alpha 2,ACTA2,fibrosis,Chronic,380,Moderate,Myofibroblast marker
+Connective Tissue Growth Factor,CTGF,fibrosis,Chronic,520,High,CCN2 fibrosis
+Fibronectin 1,FN1,fibrosis,Chronic,620,Moderate,ECM protein
+Matrix Metallopeptidase 2,MMP2,fibrosis,Both,485,High,Collagenase
+TIMP Metallopeptidase Inhibitor 1,TIMP1,fibrosis,Chronic,380,Moderate,MMP inhibitor
+Toll Like Receptor 2,TLR2,wolbachia,Acute,580,High,Wolbachia sensing
+Toll Like Receptor 4,TLR4,wolbachia,Acute,650,High,LPS/Wolbachia
+MYD88 Innate Immune Signal Transduction,MYD88,wolbachia,Acute,420,High,TLR signaling
+Nucleotide Binding Oligomerization Domain 2,NOD2,wolbachia,Acute,380,High,Intracellular sensing
+NLR Family Pyrin Domain Containing 3,NLRP3,wolbachia,Acute,520,High,Inflammasome
+Interleukin-6,IL6,inflammation,Acute,980,High,Acute phase
+Tumor Necrosis Factor,TNF,inflammation,Acute,1250,High,Pro-inflammatory
+Interleukin-1 Beta,IL1B,inflammation,Acute,720,High,Inflammasome product
+Interleukin-10,IL10,inflammation,Protective,485,High,Anti-inflammatory
+C-C Motif Chemokine Ligand 2,CCL2,inflammation,Acute,380,Moderate,Monocyte recruitment
+Interleukin-8,CXCL8,inflammation,Acute,520,Moderate,Neutrophil chemotaxis
+Interleukin-4,IL4,th2_response,Chronic,650,High,Th2 cytokine
+Interleukin-5,IL5,th2_response,Chronic,420,High,Eosinophil activation
+Interleukin-13,IL13,th2_response,Chronic,520,High,Th2 fibrosis
+GATA Binding Protein 3,GATA3,th2_response,Chronic,380,Moderate,Th2 master TF
+Signal Transducer And Activator 6,STAT6,th2_response,Chronic,320,High,IL4/13 signaling
+C-C Motif Chemokine Receptor 3,CCR3,th2_response,Chronic,245,High,Eosinophil receptor
+C-C Motif Chemokine Ligand 11,CCL11,eosinophil,Chronic,285,Moderate,Eotaxin-1
+C-C Motif Chemokine Ligand 24,CCL24,eosinophil,Chronic,180,Moderate,Eotaxin-2
+C-C Motif Chemokine Ligand 26,CCL26,eosinophil,Chronic,145,Moderate,Eotaxin-3
+Eosinophil Peroxidase,EPX,eosinophil,Chronic,220,Low,Eosinophil granule
+Ribonuclease A Family Member 3,RNASE3,eosinophil,Chronic,180,Low,ECP
+Proteoglycan 2,PRG2,eosinophil,Chronic,145,Low,MBP eosinophil
+Tryptase Alpha/Beta 1,TPSAB1,mast_cell,Acute,285,Moderate,Mast cell tryptase
+Chymase 1,CMA1,mast_cell,Acute,220,Moderate,Mast cell chymase
+KIT Proto-Oncogene,KIT,mast_cell,Acute,580,High,Mast cell receptor
+Fc Fragment Of IgE Receptor Ia,FCER1A,mast_cell,Acute,320,High,IgE receptor
+Histidine Decarboxylase,HDC,mast_cell,Acute,245,High,Histamine synthesis
+Interleukin-33,IL33,inflammation,Both,420,High,Alarmin
+Matrix Metallopeptidase 9,MMP9,fibrosis,Both,620,High,Gelatinase
+Hypoxia Inducible Factor 1 Alpha,HIF1A,lymphatic,Chronic,850,High,Hypoxia response
+Nuclear Factor Kappa B Subunit 1,NFKB1,inflammation,Both,850,High,Inflammation master
+Periostin,POSTN,fibrosis,Chronic,380,Moderate,ECM matricellular
+Platelet Derived Growth Factor Subunit B,PDGFB,fibrosis,Chronic,420,High,Fibroblast activation
+Angiopoietin 2,ANGPT2,lymphatic,Chronic,520,High,Vascular remodeling
